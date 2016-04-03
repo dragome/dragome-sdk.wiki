@@ -15,7 +15,7 @@ public URL getAdditionalCodeKeepConfigFile()
 }
 ```
 
-File format is the same of Proguard config files:
+_/additional-code-keep.conf_ format is the same of Proguard config files:
 
 ``` java
 -keep class com.badlogic.gdx.assets.loaders.AsynchronousAssetLoader { *; }
